@@ -60,3 +60,7 @@ jogo-memoria/
 - Não há níveis de dificuldade, recorde salvo nem modo multiplayer — é uma partida única contra o relógio.
 - A fonte decorativa do `main.css` (`'Black And White Picture'`) não é importada no HTML, então o navegador usa uma fonte genérica.
 - Projeto de estudo (commit único, de 2023): sem testes automatizados.
+
+## Licença
+
+© 2026 Matheus Brasil. Todos os direitos reservados. Este código é disponibilizado apenas para visualização no portfólio; não é permitido copiar, usar, modificar ou redistribuir sem autorização prévia.
